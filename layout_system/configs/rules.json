@@ -1,0 +1,5 @@
+{
+  "room_area_tolerance": 0.1,
+  "max_coverage_ratio": 0.95,
+  "require_all_rooms": true
+}
