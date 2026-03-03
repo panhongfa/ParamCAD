@@ -1,0 +1,6 @@
+{
+  "unit": "mm",
+  "lineweight_wall": 0.35,
+  "lineweight_dimension": 0.18,
+  "include_frame": true
+}
